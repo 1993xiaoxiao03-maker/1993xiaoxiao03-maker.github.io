@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プロフィールシート</title>
+<style>
+:root{--navy:#18324b;--blue:#47799b;--pale:#edf4f8;--line:#d6e0e8;--text:#263746;--muted:#6d7e8b}
+*{box-sizing:border-box}
+body{margin:0;padding:30px;background:radial-gradient(circle at 10% 0%,#f8fbfd 0,#e9eef3 45%,#e3eaf0 100%);color:var(--text);font-family:"Noto Sans JP","Yu Gothic",Meiryo,sans-serif}
+.toolbar{max-width:900px;margin:0 auto 14px;display:flex;justify-content:flex-end;gap:9px}
+button{border:0;border-radius:7px;padding:10px 16px;background:var(--navy);color:#fff;font-size:14px;cursor:pointer}
+button.alt{background:#748696}
+.page{max-width:900px;margin:auto;background:#fff;box-shadow:0 18px 55px #1b334425;border-radius:16px;overflow:hidden;border:1px solid #e1e8ee}
+.hero{background:linear-gradient(125deg,#142b40 0%,#315d7c 58%,#6e9ab5 100%);color:white;padding:38px 44px;position:relative;overflow:hidden}
+.eyebrow{font-size:11px;letter-spacing:.24em;opacity:.8;margin-bottom:8px}
+h1{font-size:29px;letter-spacing:.12em;margin:0}
+.hero p{margin:9px 0 0;font-size:13px;opacity:.88}.hero:after{content:'PROFILE';position:absolute;right:28px;bottom:-20px;font-size:76px;font-weight:800;letter-spacing:.08em;color:#ffffff10;pointer-events:none}
+.content{padding:32px 44px 38px}
+.section{margin-bottom:27px}
+.heading{display:flex;align-items:center;gap:11px;margin:0 0 13px;color:var(--navy);font-size:16px}
+.heading:before{content:"";width:5px;height:20px;border-radius:3px;background:var(--blue)}
+table{width:100%;border-collapse:separate;border-spacing:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 3px 12px #24394a08}
+th,td{padding:13px 16px;border-bottom:1px solid var(--line);line-height:1.75;vertical-align:top}
+tr:last-child th,tr:last-child td{border-bottom:0}
+th{width:23%;background:var(--pale);color:#34546c;text-align:left;font-weight:600;font-size:13px}
+td{font-size:14px}
+.pr{border:1px solid var(--line);background:#fbfcfd;border-radius:8px;padding:18px 20px;line-height:2;font-size:14px;min-height:130px}
+[contenteditable=true]{outline:none;border-radius:3px}
+[contenteditable=true]:focus{background:#fff8dd;box-shadow:0 0 0 2px #e6c86a}
+.note{font-size:11px;color:var(--muted);margin:0}
+@media(max-width:700px){
+  body{padding:clamp(6px,2.5vw,16px)}
+  .toolbar{flex-wrap:wrap}
+  .page{width:100%;max-width:100%;border-radius:10px}
+  .hero{padding:clamp(22px,5vw,32px) clamp(16px,4vw,28px)}
+  .hero:after{font-size:clamp(42px,12vw,70px);right:12px;bottom:-12px}
+  .content{padding:clamp(16px,4vw,26px)}
+  h1{font-size:clamp(20px,5.5vw,27px);letter-spacing:.07em}
+  table{width:100%;table-layout:fixed}
+  th,td{padding:clamp(8px,2.5vw,12px);font-size:clamp(12px,3.2vw,14px);overflow-wrap:anywhere;word-break:normal}
+  th{width:27%;min-width:0}
+  .pr{padding:clamp(12px,3vw,18px);font-size:clamp(12px,3.2vw,14px);overflow-wrap:anywhere}
+}
+@media(max-width:380px){
+  body{padding:4px}
+  .page{border-radius:7px}
+  .content{padding:12px}
+  th{width:25%}
+  th,td{padding:7px;font-size:11px}
+  .toolbar button{padding:8px 10px;font-size:12px}
+}
+@media print{body{padding:0;background:#fff}.toolbar{display:none}.page{box-shadow:none;border-radius:0}.hero{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+</style></head>
+<body>
+<div class="toolbar"><button onclick="window.print()">印刷・PDF保存</button><button class="alt" onclick="location.reload()">初期表示に戻す</button></div>
+<main class="page">
+<header class="hero"><div class="eyebrow">PERSONAL PROFILE</div><h1>プロフィールシート</h1><p>これまでの経験と、これからの目標</p></header>
+<div class="content">
+<section class="section"><h2 class="heading">基本情報・経歴</h2>
+<table>
+<tr><th>名前</th><td contenteditable="true">XIAO YUNHUI</td></tr>
+<tr><th>出身</th><td contenteditable="true">中国・湖北省武漢市</td></tr>
+<tr><th>学歴</th><td contenteditable="true">中国の高等学校を卒業<br>東京豊島IT医療福祉専門学校 AIビジネス学科　在学中（2027年3月卒業予定）</td></tr>
+<tr><th>職歴</th><td contenteditable="true">（勤務先・期間・仕事内容を入力）</td></tr>
+<tr><th>アルバイト歴</th><td contenteditable="true">居酒屋の厨房業務（勤務期間を入力）<br>調理補助、仕込み、洗い物など</td></tr>
+</table></section>
+<section class="section"><h2 class="heading">資格・スキル</h2>
+<table>
+<tr><th>資格</th><td contenteditable="true">日本語能力試験 JLPT N2</td></tr>
+<tr><th>スキル</th><td contenteditable="true">中国語（母語）／日本語（JLPT N2）<br>（PC・Officeなど、実際にできるスキルを追記）</td></tr>
+<tr><th>趣味</th><td contenteditable="true">散歩、写真撮影</td></tr>
+</table></section>
+<section class="section"><h2 class="heading">自己PR</h2>
+<div class="pr" contenteditable="true">私の強みは、目標に向かって継続して努力できることです。日本での学習とアルバイトを両立しながら、日本語力や仕事に必要な知識を身につけてきました。アルバイトでは、周囲と協力し、任された仕事に責任を持って取り組むことを大切にしています。これからも新しい知識やスキルを積極的に学び、成長していきたいと考えています。</div>
+</section>
+<p class="note">文字部分をクリックして直接編集できます。印刷ボタンから印刷、またはPDFとして保存できます。</p>
+</div></main></body></html>
